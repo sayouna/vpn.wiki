@@ -29,8 +29,8 @@
 
 **超链接**
 
-[谷歌1](www.google.com)
-
+[谷歌](www.google.com)
+[text](url)
 
 **图片**
 
